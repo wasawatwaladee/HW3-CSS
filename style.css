@@ -1,0 +1,57 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card{
+    margin:2rem auto;
+    position:relative;
+    text-align: center;
+    border: 1px solid grey;
+    width: 20%;
+    border-radius: 2%;
+}
+
+img{
+    width: 100%;
+    border-bottom: 1px solid grey;
+    
+}
+
+.card::before{
+    content:"x";
+    position:absolute;
+    display: flex;
+    top:-10px;
+    font-size: 2rem;
+    color:gray;
+    
+
+}
+
+
+h4{
+    font-size: 1.5rem;
+    padding: 1.5rem;
+
+}
+
+h4::before{
+    content:"9";
+    position: absolute;
+    top:-20px;
+    right:-20px;
+    background-color: red;
+    padding: 1rem;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:20px;
+    width: 20px;
+    color:white
+    
+}
+
